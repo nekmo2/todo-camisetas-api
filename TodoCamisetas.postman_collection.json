@@ -1,0 +1,212 @@
+{
+  "info": {
+    "name": "TodoCamisetas API",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "item": [
+    {
+      "name": "Camisetas",
+      "item": [
+        {
+          "name": "GET all camisetas",
+          "request": {
+            "method": "GET",
+            "url": "http://localhost:8080/api/camisetas"
+          }
+        },
+        {
+          "name": "GET camiseta by id",
+          "request": {
+            "method": "GET",
+            "url": "http://localhost:8080/api/camisetas/2"
+          }
+        },
+        {
+          "name": "POST camiseta",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"titulo\": \"Real Madrid 2024\",\n  \"club\": \"Real Madrid\",\n  \"pais\": \"España\",\n  \"tipo\": \"Local\",\n  \"color\": \"Blanco\",\n  \"precio\": 89990,\n  \"codigo_sku\": \"RM2024HOME\",\n  \"detalles\": \"Camiseta temporada 2024\"\n}"
+            },
+            "url": "http://localhost:8080/api/camisetas"
+          }
+        },
+        {
+          "name": "PUT camiseta",
+          "request": {
+            "method": "PUT",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"titulo\": \"Real Madrid 2024 EDIT\",\n  \"precio\": 89990\n}"
+            },
+            "url": "http://localhost:8080/api/camisetas/2"
+          }
+        },
+        {
+          "name": "DELETE camiseta",
+          "request": {
+            "method": "DELETE",
+            "url": "http://localhost:8080/api/camisetas/2"
+          }
+        },
+        {
+          "name": "GET tallas de camiseta",
+          "request": {
+            "method": "GET",
+            "url": "http://localhost:8080/api/camisetas/2/tallas"
+          }
+        },
+        {
+          "name": "POST asignar talla",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"talla_id\": 1\n}"
+            },
+            "url": "http://localhost:8080/api/camisetas/2/tallas"
+          }
+        }
+      ]
+    },
+    {
+      "name": "Clientes",
+      "item": [
+        {
+          "name": "GET all clientes",
+          "request": {
+            "method": "GET",
+            "url": "http://localhost:8080/api/clientes"
+          }
+        },
+        {
+          "name": "GET cliente by id",
+          "request": {
+            "method": "GET",
+            "url": "http://localhost:8080/api/clientes/2"
+          }
+        },
+        {
+          "name": "POST cliente",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"nombre_comercial\": \"Tienda 90minutos\",\n  \"rut\": \"11111111-1\",\n  \"direccion\": \"Santiago Centro\",\n  \"categoria\": \"Preferencial\",\n  \"contacto_nombre\": \"Carlos Rojas\",\n  \"contacto_email\": \"contacto@90minutos.cl\",\n  \"porcentaje_oferta\": 15\n}"
+            },
+            "url": "http://localhost:8080/api/clientes"
+          }
+        },
+        {
+          "name": "PUT cliente",
+          "request": {
+            "method": "PUT",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"nombre_comercial\": \"Tienda 90minutos EDIT\",\n  \"porcentaje_oferta\": 20\n}"
+            },
+            "url": "http://localhost:8080/api/clientes/2"
+          }
+        },
+        {
+          "name": "DELETE cliente",
+          "request": {
+            "method": "DELETE",
+            "url": "http://localhost:8080/api/clientes/2"
+          }
+        }
+      ]
+    },
+    {
+      "name": "Tallas",
+      "item": [
+        {
+          "name": "GET all tallas",
+          "request": {
+            "method": "GET",
+            "url": "http://localhost:8080/api/tallas"
+          }
+        },
+        {
+          "name": "GET talla by id",
+          "request": {
+            "method": "GET",
+            "url": "http://localhost:8080/api/tallas/1"
+          }
+        },
+        {
+          "name": "POST talla",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"nombre\": \"XL\"\n}"
+            },
+            "url": "http://localhost:8080/api/tallas"
+          }
+        },
+        {
+          "name": "PUT talla",
+          "request": {
+            "method": "PUT",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"nombre\": \"XXL\"\n}"
+            },
+            "url": "http://localhost:8080/api/tallas/1"
+          }
+        },
+        {
+          "name": "DELETE talla",
+          "request": {
+            "method": "DELETE",
+            "url": "http://localhost:8080/api/tallas/1"
+          }
+        }
+      ]
+    }
+  ]
+}

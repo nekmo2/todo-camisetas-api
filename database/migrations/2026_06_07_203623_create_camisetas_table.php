@@ -1,0 +1,42 @@
+<?php
+
+use Illuminate\Database\Migrations\Migration;
+use Illuminate\Database\Schema\Blueprint;
+use Illuminate\Support\Facades\Schema;
+
+return new class extends Migration
+{
+    /**
+     * Run the migrations.
+     */
+    public function up(): void
+    {
+        Schema::create('camisetas', function (Blueprint $table) {
+            $table->id();
+
+            $table->string('titulo');
+            $table->string('club');
+            $table->string('pais');
+            $table->string('tipo');
+            $table->string('color');
+
+            $table->decimal('precio', 10, 2);
+            $table->string('codigo_sku')->unique();
+
+            $table->text('detalles')->nullable();
+
+            // Soft delete (buena práctica del examen)
+            $table->softDeletes();
+
+            $table->timestamps();
+        });
+    }
+
+    /**
+     * Reverse the migrations.
+     */
+    public function down(): void
+    {
+        Schema::dropIfExists('camisetas');
+    }
+};
